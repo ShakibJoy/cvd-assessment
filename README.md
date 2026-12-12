@@ -19,10 +19,8 @@ SHAP showed that BMI, diabetes status, systolic blood pressure, and total choles
 the predictions, while the engineered features contributed little. See the paper for details.
 
 ## Contributions
-- **Shakib Taher Joy:** proposed the regression framing; clinically derived feature
-  engineering; model development and tuning; SHAP and coefficient analysis; literature review
-  and the feature-engineering and modeling sections of the paper.
-- **Arijeet Barua:** data preprocessing.
+- **Shakib Taher Joy:** conceived the project and proposed the regression framing; built the initial pipeline, from data processing to the regression models; clinically derived feature engineering; model development and tuning; SHAP and coefficient analysis; literature review; and the feature-engineering and modeling sections of the paper.
+- **Arijeet Barua:** proposed and contributed the residual and predicted-versus-true diagnostic analyses; reviewed modeling choices.
 - **Dr. Mohammad Monirujjaman Khan:** supervision.
 
 ## Dataset
